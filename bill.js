@@ -1,0 +1,20 @@
+// bill.js -split the bill between friends
+const billText = "87";
+const friends = 4;
+const wallet = 25;
+const bill = Number(billText);
+const leftover = bill % friends;
+const share = (bill - leftover) / friends;
+const isEven = friends % 2 === 0;
+const isBill87 = bill === 87;
+const canPay = wallet >= share && bill > 0;
+const hasMoneyOrBill = wallet >= share || bill > 0;
+const ten = Number("ten");
+console.log("Bill:", bill);
+console.log("Leftover:", leftover);
+console.log("Each person's share:", share);
+console.log("Are friends even:", isEven);
+console.log("Is bill 87:", isBill87);
+console.log("Can pay:", canPay);
+console.log("Money or bill condition:", hasMoneyOrBill);
+console.log("Number ten:", ten);
